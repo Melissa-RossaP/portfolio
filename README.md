@@ -34,27 +34,6 @@ Nele, você encontra projetos selecionados, ferramentas e linguagens que utilizo
 - Design responsivo
 - Google Fonts
 
-## Estrutura do projeto
-
-```text
-portfolio/
-├── index.html
-├── README.md
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── assets/
-    └── images/
-        └── melissa.webp
-```
-
-## Executar localmente
-
-1. Faça o download ou clone este repositório.
-2. Abra a pasta do projeto no VS Code.
-3. Execute o arquivo `index.html` no navegador ou utilize a extensão Live Server.
-
 ## Contato
 
 - **E-mail:** melissarossap@gmail.com
